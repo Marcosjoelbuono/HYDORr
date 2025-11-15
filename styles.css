@@ -1,0 +1,250 @@
+
+
+* {
+    margin: 0 ;
+    padding: 0 ;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: 'poppins', sans-serif;
+    color: #2d3a2d;
+    background-color: #f9fef9;
+}
+/*estilos del header*/
+.header {
+    
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 430px;
+    padding: 15px 40px;
+    background-color: #ffffffb3;
+    backdrop-filter: blur(5px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+}
+
+.logo {
+    
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #0077b6;
+
+}
+
+.nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    color: #2d3a2d;
+    font-weight: 10;
+    
+}
+
+nav a:hover {
+    color: #0077b6;
+}
+
+/*.redes .icono {
+    text-decoration: none;
+    margin-left: 1000px;
+    font-size: 1.3rem;
+}*/
+/* estilos de Inicio*/
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('/imagenes/cascada') center/cover no-repeat;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+.hero button {
+    background-color: #00b4d8;
+    border: none;
+    padding: 12px 25px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 15px;
+}
+
+.hero button:hover {
+    background-color: #0077b6;
+}
+
+/*Estilos del pe nosotros*/
+
+#nosotros {
+  background-color: #f7fcfc;
+  padding: 60px 20px;
+  text-align: center;
+   background: url('/imagenes/P7053013.jpg') center/cover no-repeat;
+   
+}
+
+#nosotros h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+#nosotros p {
+  max-width: 700px;
+  margin: 0 auto 15px auto;
+  color: white;
+  line-height: 1.6;
+}
+
+
+/* Estilos de cards marcas*/
+.marcas {
+    text-align: center;
+    padding: 80px 20px;
+    background: url('/imagenes/hoja\ con\ agua');
+}
+
+.marcas h2 {
+    margin-bottom: 50px;
+    color: white;
+    text-shadow: 0 0px 6px rgba(0, 0, 0, 1000000000000);
+}
+
+.contenedor-marcas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: rgba(242, 242, 242, 0.2);
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translatey(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.card h3 {
+
+color: #ffffff;
+
+}
+
+.card img {
+  width: 100%;
+  height: 500px;
+  object-fit: contain;
+  border-radius: 10px;
+ 
+}
+
+/*Estilos de Contacto*/
+
+#contacto {
+background-color:#e9f7f5;
+padding: 40px 20px;
+text-align: center;
+
+}
+
+#contacto h2 {
+
+font-size: 1.8rem;
+color: #0077b6;
+margin-bottom: 10px;
+
+}
+
+.contacto-info p {
+
+margin: 10px 0;
+color: #333;
+font-size: 1rem;
+
+}
+
+.icono {
+    display: inline-block;
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    margin: 0 10px;
+    width: 70px;
+    height: 70px;
+}
+
+.icono:hover {
+    transform: translatey(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.icono img {
+  width: 100%;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 10px;
+ 
+}
+
+
+/*.contacto-links {
+
+margin-top: 45px;
+
+}
+
+.contacto-links a {
+    
+    margin: 10px ;
+    padding: 5px 20px;
+    background-color: #0077b6;
+    color: #fff;
+    border-radius: 30px;
+    transition: 0.3s;
+    text-decoration: none;
+
+}
+
+.contacto-links a:hover {
+
+background-color: #0d99e5;
+
+}*/
+/* estilos de footer*/
+.footer {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+
+
+
+
+    
+    
+
+
+
+
+
